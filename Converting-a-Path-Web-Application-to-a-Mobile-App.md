@@ -99,7 +99,7 @@ Now you can test your application in an emulator. To create an Android emulator 
 ![Launch AVD Manager](https://github.com/zhaw-weberm16/path/blob/master/wiki/pictures/AVD_Manager.png)
 2. Create a new virtual device.
 3. Configure your device.
-4. Run 'cordova emulate android' to emulate your app in the create emulator.
+4. Run 'cordova emulate android' to emulate your app in the created emulator.
 
 **11. Publish your app**
 
