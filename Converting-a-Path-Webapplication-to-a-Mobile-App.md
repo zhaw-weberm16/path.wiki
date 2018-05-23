@@ -1,1 +1,0 @@
-This tutorial shows how you can convert your Path webapplication to a mobile app, which can be deployed on any mobile operating system. 
