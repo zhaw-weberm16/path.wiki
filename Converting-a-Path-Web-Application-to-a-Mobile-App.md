@@ -54,3 +54,24 @@ _Hint: You don't have to copy the node_modules folder_
 
 **5. Merge the package.json files**
 
+Open both package.json files and merge them carefully. The resulting package.json file (in the Cordova project) should look like the one below.
+
+![Merged package.json](https://github.com/zhaw-weberm16/path/blob/master/wiki/pictures/merge_packageJson.png)
+
+
+**6. Run npm install**
+
+Run npm install to install all dependencies for your project.
+
+
+**7. Run ng serve for a development server**
+
+By now you have successfully converted your Path application to a mobile app. You can run 'ng serve' for a development server. Navigate to http://localhost:4200/. The app will automatically reload if you make any changes.
+
+
+**8. Add the Cordova plugin**
+
+To add the Cordova plugin you have to add the following script tag to your index.html file:
+
+`<script type=”text/javascript” src=”cordova.js”></script>`
+
