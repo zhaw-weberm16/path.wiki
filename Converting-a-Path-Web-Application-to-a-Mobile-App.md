@@ -88,7 +88,7 @@ Now you can add other Cordova plugins to access native functions of smartphones 
 
 To build and run your app you have to make some more adjustments to you app:
 1. Open the index.html file and change the tag `<base href="/">` to `<base href="./">`. This enables Cordova to access files in a directory path since we are not hosting on a server.
-2. A angular project creates a folder called 'dist' during the build process. Cordova does not know this folder. Instead it uses a folder called 'www'. This means that we have to change to output for our project from the 'dist' to the 'www' folder. To achieve this, open the .angular-cli.json file and change 'outDir' to 'www'.
+2. An angular project creates a folder called 'dist' during the build process. Cordova does not know this folder. Instead it uses a folder called 'www'. This means that we have to change to output for our project from the 'dist' to the 'www' folder. To achieve this, open the .angular-cli.json file and change 'outDir' to 'www'.
 3. Run 'ng build'. This will create the 'www' folder with the required output files.
 
 
