@@ -75,3 +75,32 @@ To add the Cordova plugin you have to add the following script tag to your index
 
 `<script type=”text/javascript” src=”cordova.js”></script>`
 
+_Hint: cordova.js does not have to exist yet, it will be generated if you build the application_
+
+Add the Cordova plugin with the command below:
+
+`cordova plugin add cordova-plugin-device`
+
+Now you can add other Cordova plugins to access native functions of smartphones like the camera or GPS.
+
+
+**9. Build and run your app**
+
+To build and run your app you have to make some more adjustments to you app:
+1. Open the index.html file and change the tag `<base href="/">` to `<base href="./">`. This enables Cordova to access files in a directory path since we are not hosting on a server.
+2. A angular project creates a folder called 'dist' during the build process. Cordova does not know this folder. Instead it uses a folder called 'www'. This means that we have to change to output for our project from the 'dist' to the 'www' folder. To achieve this, open the .angular-cli.json file and change 'outDir' to 'www'.
+3. Run 'ng build'. This will create the 'www' folder with the required output files.
+
+
+**10. Test your application in an emulator**
+
+Now you can test your application in an emulator. To create an Android emulator you can use Android Studio by executing the following steps:
+1. Launch the AVD (Android Virtual Device) Manager from Android Studio.
+![Launch AVD Manager](https://github.com/zhaw-weberm16/path/blob/master/wiki/pictures/AVD_Manager.png)
+2. Create a new virtual device.
+3. Configure your device.
+4. Run 'cordova emulate android' to emulate your app in the create emulator.
+
+**11. Publish your app**
+
+Now you can go on and publish your app on the Google Play Store or the Appstore of Apple if you like to.
