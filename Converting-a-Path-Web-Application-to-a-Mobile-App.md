@@ -8,3 +8,4 @@ _**Before you execute this tutorial you should ensure that you have a backup of 
 
 1. Cordova create
 The first step is to create a new Cordova project. Navigate to to desired directory and execute the following command:
+![Cordova create](https://github.com/zhaw-weberm16/path/tree/master/wiki/pictures/cordova_create.png)
