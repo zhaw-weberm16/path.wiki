@@ -4,7 +4,7 @@ This tutorial shows how you can convert your Path web application to a mobile ap
 * Cordova CLI installed
 * Angular CLI installed
 
-_**Before you execute this tutorial you should ensure that you have a backup of your application**_
+_**Important**: Before you execute this tutorial you should ensure that you have a backup of your application_
 
 
 **1. Cordova create**
